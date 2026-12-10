@@ -7,17 +7,12 @@
 
 ## About me
 
-I'm a Computer Science undergraduate who enjoys building software
-that solves real problems. I'm particularly interested in software
-engineering, artificial intelligence, and understanding how things
-work under the hood.
-
-Most of my projects start with a problem I've encountered or
-something I'm curious enough to figure out myself.
+I'm a Computer Science undergraduate who enjoys building software. I'm curently interested in software
+development and artificial intelligence.
 
 ### What I'm working on
 
-- Exploring LLM fine-tuning and retrieval-augmented generation.
+- Exploring LLM reinforcement learning.
 - Developing mobile applications and backend systems.
 - Exploring autonomous robotics with UB Lunabotics.
 
