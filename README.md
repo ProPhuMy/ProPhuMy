@@ -22,7 +22,7 @@ development and artificial intelligence.
 | :--- | :--- |
 | [**Persona Mimic**](https://github.com/ProPhuMy/Persona-mimic) | Personalized language generation using LLM fine-tuning and RAG. |
 | **SafeSpace** (private codebase)| Mobile application with persistent upload queues, session management, and video history synchronization. |
-| [**CLI Email Client**] (https://github.com/ProPhuMy/Climail) | Terminal-based email client with OAuth authentication, local caching, and attachment support. |
+| [**CLI Email Client**](https://github.com/ProPhuMy/Climail) | Terminal-based email client with OAuth authentication, local caching, and attachment support. |
 
 ## Technologies
 
