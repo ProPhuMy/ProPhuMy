@@ -28,15 +28,23 @@ development and artificial intelligence.
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=py,cpp,java,ts,js)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,ts,js,java,c,cpp)](https://skillicons.dev)
 
-**Frameworks & tools**
+**Frameworks & Libraries**
 
-[![Tools](https://skillicons.dev/icons?i=react,flask,pytorch,firebase,sqlite,git)](https://skillicons.dev)
+[![Frameworks](https://skillicons.dev/icons?i=react,nestjs,flask,pytorch,opencv)](https://skillicons.dev)
 
-**Development environment**
+**Databases**
 
-[![Environment](https://skillicons.dev/icons?i=arch,neovim,bash)](https://skillicons.dev)
+[![Databases](https://skillicons.dev/icons?i=postgres,sqlite,firebase)](https://skillicons.dev)
+
+**Development Tools**
+
+[![Tools](https://skillicons.dev/icons?i=git,docker,linux,bash)](https://skillicons.dev)
+
+**Development Environment**
+
+[![Environment](https://skillicons.dev/icons?i=arch,neovim)](https://skillicons.dev)
 
 ---
 
